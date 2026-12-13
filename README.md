@@ -4,7 +4,11 @@
 
 ![白龙娘与星河龙珠 · AI 绘制的模组宣传插画](docs/media/white-dragon.webp)
 
-[**在 DMM 中添加模组源**](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)　·　[实机截图与两个版本下载](https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1)
+> **请等 DMM 2.4 正式版发布后再添加模组源。** 在 DMM 2.3.0 中，点击「在 DMM 中添加模组源」只会打开管理器，不会弹出确认窗口，也不会添加模组源。
+>
+> **现在可以手动安装。** 从下表任选一个 ZIP，解压后将 VPK 拖入 DMM 的 **Mods Library**。
+
+[模组安装主页](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)　·　[实机截图与两个版本下载](https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1)
 
 白龙娘用星河龙珠代替了手中的书本。普攻射出星辰，冲刺时白龙掠过肩侧，蓄力重击则有三条白龙一同扑出。
 
@@ -69,9 +73,9 @@
 
 ## 使用 Deadlock Mod Manager 安装
 
-**支持 Mod Sources 的客户端** 可从[安装页](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)添加模组源。在 Mods Store 选择「Chatgpt 白龙娘 替换佩吉」，搜索「白龙娘」或「Paige」，在原声和语音替换之间选一个版本。若预览版的英雄皮肤页没有显示该条目，请在 My Mods 查找。
+**通过模组源安装**　请等待 DMM 2.4 正式版。更新后，若客户端已提供 Mod Sources 入口，可从[安装主页](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)添加模组源，再到 Mods Store 选择「Chatgpt 白龙娘 替换佩吉」，搜索「白龙娘」或「Paige」，任选一个版本。
 
-**DMM 2.3 或手动安装**
+**手动安装（适用于 DMM 2.3.0）**
 
 1. 退出游戏，停用旧版和其他修改相同资源的模组。
 2. 下载并解压一个 ZIP。每个压缩包内只有一个完整的 VPK。
@@ -84,6 +88,8 @@
 
 **White Dragon for Paige is a character replacement mod for Deadlock.** It includes a new character model and celestial orb, custom effects for primary fire, reload, heavy melee, dashes, wall jumps and all four abilities, a 3D hero selection scene, portraits and ability icons.
 
-Download **one** ZIP from the table above. Choose the first to keep the original voices or the second for optional Chinese voice replacements. Extract the VPK and import it into **Mods Library** under **Skins**. Select Paige if auto-detection misses the hero. Disable older versions and conflicting mods before enabling this one.
+**Please wait for the stable release of DMM 2.4 before using the Add Source button.** In DMM 2.3.0, the button only opens the manager. No confirmation appears and the source is not added.
+
+To install manually, download **one** ZIP from the table above. Choose the first to keep the original voices or the second for optional Chinese voice replacements. Extract the VPK and import it into **Mods Library** under **Skins**. Select Paige if auto-detection misses the hero. Disable older versions and conflicting mods before enabling this one.
 
 本模组由玩家制作，制作过程中使用了 AI 辅助。与 Valve 及 OpenAI 无官方关联。 Unofficial fan mod made with AI assistance.
