@@ -1,0 +1,109 @@
+{
+  "id": "chatgpt-white-dragon-paige",
+  "title": "Chatgpt 白龙娘 替换佩吉",
+  "hero": "paige",
+  "contentType": "skins",
+  "isNsfw": false,
+  "availability": "available",
+  "tags": [
+    "Chatgpt",
+    "白龙娘",
+    "白龙",
+    "Paige",
+    "White Dragon",
+    "Dragon Girl",
+    "VFX",
+    "UI",
+    "语音替换",
+    "原声",
+    "Voice",
+    "全特效",
+    "UI6",
+    "VO1",
+    "Deadlock",
+    "佩吉",
+    "白龙娘 佩吉",
+    "白龙娘佩吉"
+  ],
+  "description": "《Deadlock》角色皮肤 · White Dragon for Paige\n\n白龙娘用星河龙珠代替手中的书本。普攻射出星核，换弹时星光回流，冲刺与蹬墙带出龙影，蓄力重击时三条白龙一同扑出。\n\n1 · 书龙召出白龙吐息，沿途留下星光与淡紫色火焰。\n2 · 主角护体展开旋结纹银盾，白紫流光环绕队友。\n3 · 迷人读物以星环剑标出范围，定身时紫水晶从目标脚下升起。\n4 · 集结冲锋在蓄力时旋转龙珠，释放时白龙向前奔涌。\n\n两个版本都包含完整模型、四个技能特效、动作特效、3D 托珠选人场景与 12 张界面图。保留原有技能数值、判定、位移和字幕。\n\n只选一个完整包。切换前先停用旧版和修改相同资源的模组。\n模型 + 全特效 · 25.00 MiB，保留全部原声。\n模型 + 全特效 + 语音替换 · 36.21 MiB，322 段录音对应 1,345 个语音文件，另 270 个文件保留原声。\n\nChoose one complete edition. Both include the model, orb, effects, portraits and hero selection scene. Keep the original audio or select VO1 for voice replacements. Disable older versions first. Cover art was generated with AI.\n\n封面为 AI 绘制的宣传插画，实机截图见 GitHub 发布页。玩家制作，使用了 AI 辅助，与 Valve 及 OpenAI 无官方关联。",
+  "images": [
+    "../media/white-dragon.webp"
+  ],
+  "release": {
+    "id": "chatgpt-white-dragon-ui6-vo1",
+    "version": "UI6 / VO1",
+    "contentRevision": "sha256:3bca555a98af57dd7ba831e97ac5a133e2f3f24960fc3ec39b8f62ac32f1c040",
+    "artifacts": [
+      {
+        "id": "original-zip",
+        "filename": "Chatgpt-White-Dragon-Paige.zip",
+        "format": "zip",
+        "size": 26213066,
+        "hashes": {
+          "sha256": "1c9dbd546adc7678aa4fcff83dde38ecab9c295e0c02b5025eefec00025f8a8b"
+        },
+        "download": {
+          "url": "https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/download/UI6-VO1/Chatgpt-White-Dragon-Paige.zip"
+        }
+      },
+      {
+        "id": "voice-zip",
+        "filename": "Chatgpt-White-Dragon-Paige-Voice.zip",
+        "format": "zip",
+        "size": 37964256,
+        "hashes": {
+          "sha256": "939e447d337151e359dc8482d4cc523d8c96de44897a9b08cfe0968e8aa79142"
+        },
+        "download": {
+          "url": "https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/download/UI6-VO1/Chatgpt-White-Dragon-Paige-Voice.zip"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "components",
+      "components": [
+        {
+          "id": "original",
+          "label": "模型 + 全特效 · 原声",
+          "files": [
+            {
+              "artifactId": "original-zip",
+              "path": "Chatgpt-White-Dragon-Paige.vpk"
+            }
+          ]
+        },
+        {
+          "id": "voice",
+          "label": "模型 + 全特效 + 语音替换 · VO1",
+          "files": [
+            {
+              "artifactId": "voice-zip",
+              "path": "Chatgpt-White-Dragon-Paige-Voice.vpk"
+            }
+          ]
+        }
+      ],
+      "requiredComponents": [],
+      "choiceGroups": [
+        {
+          "id": "edition",
+          "label": "选择一个完整版本 · Choose one edition",
+          "minSelections": 1,
+          "maxSelections": 1,
+          "componentIds": [
+            "original",
+            "voice"
+          ],
+          "defaultComponentIds": [
+            "original"
+          ]
+        }
+      ]
+    },
+    "publishedAt": "2026-12-13T15:33:54Z",
+    "changelog": "《Deadlock》白龙娘皮肤首发。\n\n白龙娘用星河龙珠代替手中的书本。普攻射出星核，换弹时星光回流，冲刺与蹬墙带出龙影，蓄力重击时三条白龙一同扑出。\n\n1 · 书龙召出白龙吐息，沿途留下星光与淡紫色火焰。\n2 · 主角护体展开旋结纹银盾，白紫流光环绕队友。\n3 · 迷人读物以星环剑标出范围，定身时紫水晶从目标脚下升起。\n4 · 集结冲锋在蓄力时旋转龙珠，释放时白龙向前奔涌。\n\n两个版本都包含完整模型、四个技能特效、动作特效、3D 托珠选人场景与 12 张界面图。保留原有技能数值、判定、位移和字幕。\n\n只选一个完整包。切换前先停用旧版和修改相同资源的模组。\n模型 + 全特效 · 25.00 MiB，保留全部原声。\n模型 + 全特效 + 语音替换 · 36.21 MiB，322 段录音对应 1,345 个语音文件，另 270 个文件保留原声。"
+  },
+  "author": "Kettle07",
+  "updatedAt": "2026-12-13T15:33:54Z",
+  "homepageUrl": "https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1"
+}

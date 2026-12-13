@@ -1,0 +1,40 @@
+{
+  "snapshotId": "chatgpt-white-dragon-ui6-vo1-art-02",
+  "items": [
+    {
+      "id": "chatgpt-white-dragon-paige",
+      "title": "Chatgpt 白龙娘 替换佩吉",
+      "hero": "paige",
+      "contentType": "skins",
+      "isNsfw": false,
+      "availability": "available",
+      "tags": [
+        "Chatgpt",
+        "白龙娘",
+        "白龙",
+        "Paige",
+        "White Dragon",
+        "Dragon Girl",
+        "VFX",
+        "UI",
+        "语音替换",
+        "原声",
+        "Voice",
+        "全特效",
+        "UI6",
+        "VO1",
+        "Deadlock",
+        "佩吉",
+        "白龙娘 佩吉",
+        "白龙娘佩吉"
+      ],
+      "images": [
+        "../media/white-dragon.webp"
+      ],
+      "author": "Kettle07",
+      "updatedAt": "2026-12-13T15:33:54Z",
+      "homepageUrl": "https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1",
+      "detailUrl": "./mods/white-dragon.json"
+    }
+  ]
+}

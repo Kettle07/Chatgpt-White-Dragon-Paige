@@ -2,6 +2,10 @@
 
 **《Deadlock》模组 · 佩吉（Paige）角色替换**
 
+![白龙娘与星河龙珠 · AI 绘制的模组宣传插画](docs/media/white-dragon.webp)
+
+[**在 DMM 中添加模组源**](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)　·　[实机截图与两个版本下载](https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1)
+
 白龙娘用星河龙珠代替了手中的书本。普攻射出星辰，冲刺时白龙掠过肩侧，蓄力重击则有三条白龙一同扑出。
 
 两个版本都包含完整角色模型、四个技能特效、动作特效和界面美术。**按语音偏好下载一个 ZIP 即可。**
@@ -12,10 +16,6 @@
 | 模型 + 全特效 + 语音替换 | VO1 替换 1,345 个语音文件，另 270 个保留原声 | [语音替换版 ZIP · 36.21 MiB](https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/download/UI6-VO1/Chatgpt-White-Dragon-Paige-Voice.zip) |
 
 [查看 GitHub 正式发布页与文件校验值](https://github.com/Kettle07/Chatgpt-White-Dragon-Paige/releases/tag/UI6-VO1) · GitHub 自动生成的 Source code 压缩包不含模组。
-
-![UI6 选人实机截图，白龙娘托起龙珠，白龙虚影环绕身后](https://github.com/user-attachments/assets/cffddab8-aa9c-4008-aee6-be56ffb2bebd)
-
-*《Deadlock》英雄选择界面实机截图 · 语音替换版*
 
 ## 角色模型与星河龙珠
 
@@ -53,6 +53,10 @@
 
 ## 选人场景与界面美术
 
+![UI6 选人实机截图，白龙娘托起龙珠，白龙虚影环绕身后](https://github.com/user-attachments/assets/cffddab8-aa9c-4008-aee6-be56ffb2bebd)
+
+*《Deadlock》英雄选择界面实机截图 · 语音替换版*
+
 选人界面使用专门制作的 **3D 托珠姿势**。白龙娘抬手托起龙珠，白龙虚影绕过发梢与珠体，银河背景中可见淡紫流光和明灭的星屑。
 
 配套制作了 **12 张界面图**，包括龙首、旋结盾、星环剑和五道星轨四枚技能图标，托腮、眩晕、噤声三张状态卡面，通用头像、小地图头像和顶部竖像，以及商店中的龙珠和英雄页银河背景。
@@ -64,6 +68,10 @@
 两个版本都保留原有技能数值、命中判定、移动距离和字幕。
 
 ## 使用 Deadlock Mod Manager 安装
+
+**支持 Mod Sources 的客户端** 可从[安装页](https://kettle07.github.io/Chatgpt-White-Dragon-Paige/)添加模组源。在 Mods Store 选择「Chatgpt 白龙娘 替换佩吉」，搜索「白龙娘」或「Paige」，在原声和语音替换之间选一个版本。若预览版的英雄皮肤页没有显示该条目，请在 My Mods 查找。
+
+**DMM 2.3 或手动安装**
 
 1. 退出游戏，停用旧版和其他修改相同资源的模组。
 2. 下载并解压一个 ZIP。每个压缩包内只有一个完整的 VPK。

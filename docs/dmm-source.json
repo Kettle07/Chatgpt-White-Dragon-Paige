@@ -1,0 +1,30 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "chatgpt-white-dragon",
+  "name": "Chatgpt 白龙娘 替换佩吉",
+  "gameId": "deadlock",
+  "description": "《Deadlock》白龙娘 佩吉皮肤 · White Dragon for Paige。星河龙珠、四个技能、普攻与移动特效、选人场景和头像。可保留游戏原声或选用 VO1 语音替换。AI 辅助制作。",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://kettle07.github.io"
+    ],
+    "downloads": [
+      "https://github.com",
+      "https://release-assets.githubusercontent.com"
+    ],
+    "media": [
+      "https://kettle07.github.io"
+    ]
+  },
+  "capabilities": {
+    "search": "local",
+    "installationChoices": true,
+    "changelog": true
+  },
+  "homepageUrl": "https://kettle07.github.io/Chatgpt-White-Dragon-Paige/"
+}
